@@ -1,0 +1,11 @@
+[package]
+name = "this_is_the_flag_package"
+version = "0.1.0"
+edition = "2021"
+description = "MirageWars flag decryption utility"
+license = "MIT"
+repository = "https://github.com/ctlayon/this_is_the_flag_package"
+
+[dependencies]
+sha2 = "0.10"
+aes-gcm = "0.10"
